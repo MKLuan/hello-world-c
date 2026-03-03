@@ -1,2 +1,2 @@
 # hello-world-c
-olá, inicio-jornada
+olá, esse é o inicio da jornada
